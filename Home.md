@@ -24,7 +24,7 @@ Objetivo:
 
 Autores: Isabella Caputi - 202122075 Mario Velasquez - 202020502 Sofia Vasquez - 202123910
 
-## Etapa 1:
+# Etapa 1:
 ## Sección 1. (20%) Documentación del proceso de aprendizaje automático. 
 Se encuentra en el repositorio ocmo CanvasML_Proyecto1.pdf: https://github.com/sofiavasqueztoro/Proyecto_Grupo18.git
 
