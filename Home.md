@@ -116,10 +116,10 @@ Se encuentra en el repositorio .....
 
 ### Reuniones Etapa 2
 
-1. **Reunión de lanzamiento y planeación (29 de septiembre de 2025):** Definición de roles específicos (Isabella: aumentación y reentrenamiento; Sofía: automatización; Mario: desarrollo de aplicación; resultados: Sofía e Isabella) y revisión de los requerimientos técnicos del proyecto.
-2. **Reunión de ideación (30 de septiembre de 2025):** Discusión sobre el enfoque metodológico del reentrenamiento, diseño de los *pipelines* y definición de la arquitectura general de la aplicación.
+1. **Reunión de lanzamiento y planeación (6 de octubre de 2025):** Definición de roles específicos (Isabella: aumentación y reentrenamiento; Sofía: automatización; Mario: desarrollo de aplicación; resultados: Sofía e Isabella) y revisión de los requerimientos técnicos del proyecto.
+2. **Reunión de ideación (7 de octubre de 2025):** Discusión sobre el enfoque metodológico del reentrenamiento, diseño de los *pipelines* y definición de la arquitectura general de la aplicación.
 3. **Reuniones de seguimiento:** Comunicación continua por medio de WhatsApp para monitorear avances, resolver inconvenientes técnicos y coordinar entregas parciales.
-4. **Reunión de finalización (10 de octubre de 2025):** Validación de resultados finales, revisión de métricas comparativas, verificación del funcionamiento completo de la aplicación y consolidación de los entregables en GitHub.
+4. **Reunión de finalización (12 de octubre de 2025):** Validación de resultados finales, revisión de métricas comparativas, verificación del funcionamiento completo de la aplicación y consolidación de los entregables en GitHub.
 
 ### Puntos a Mejorar
 
