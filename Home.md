@@ -70,6 +70,52 @@ En el repositorio: https://github.com/sofiavasqueztoro/Proyecto_Grupo18.git
 
 O en este link: https://www.canva.com/design/DAGyrtD3Y_Y/zrkBFva_3LasQTYU5w3y7w/edit?utm_content=DAGyrtD3Y_Y&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
+
+## Sección 5. (8%) Trabajo en equipo
+
+### Roles y Tareas
+
+* **Mario Velásquez – Líder de Proyecto e Ingeniero de Software Responsable del Desarrollo de la Aplicación (10 horas)**
+
+  * **Rol:** Como líder de proyecto, asumió la coordinación general del equipo, definiendo los cronogramas, organizando las reuniones, asignando responsabilidades y garantizando la entrega oportuna de los entregables. Además, fue responsable del desarrollo técnico de la aplicación, asegurando la correcta integración con el modelo analítico.
+  * **Tareas realizadas:** Diseño y desarrollo de la aplicación web para la interacción del usuario con el modelo analítico, implementación de funcionalidades para la predicción y reentrenamiento del modelo mediante los *endpoints* definidos en la API REST, y documentación técnica del despliegue de la aplicación.
+  * **Retos enfrentados:** Integrar correctamente la aplicación con la API y el modelo reentrenado, garantizando la estabilidad del sistema y la correcta visualización de los resultados.
+  * **Uso de ChatGPT:** Apoyo en la definición de la arquitectura de la aplicación, la configuración de los *endpoints* en el *frontend* y la depuración de errores durante el proceso de desarrollo.
+
+* **Sofía Vásquez – Ingeniera de Software Responsable del Proceso de Automatización (10 horas)**
+
+  * **Rol:** Encargada del diseño y desarrollo del proceso de automatización completo, que incluyó la preparación de datos, construcción, persistencia y exposición del modelo analítico mediante una API REST.
+  * **Tareas realizadas:** Implementación de *pipelines* para la preparación de datos, entrenamiento y reentrenamiento del modelo; desarrollo de los dos *endpoints* de la API REST —uno para la generación de predicciones y otro para el reentrenamiento—; y documentación de las tres definiciones evaluadas de reentrenamiento, con su respectivo análisis de ventajas y desventajas.
+  * **Retos enfrentados:** Garantizar la correcta ejecución de los *pipelines* y la comunicación entre el modelo y la API, así como la gestión del archivo binario actualizado tras el reentrenamiento.
+  * **Uso de ChatGPT:** Apoyo en la estructuración del *pipeline*, validación del formato JSON en los *requests* y *responses* de la API, y revisión conceptual de las definiciones de reentrenamiento.
+
+* **Isabella Caputi – Ingeniera de Datos Responsable del Aumento y Reentrenamiento del Modelo (10 horas)**
+
+  * **Rol:** Responsable de aplicar técnicas de aumentación de datos y reentrenamiento del modelo, utilizando el nuevo conjunto de datos (*Datos_etapa 2*) y los ejemplos sintéticos generados mediante técnicas de *prompting* para mejorar el equilibrio de clases.
+  * **Tareas realizadas:** Evaluación del rendimiento del modelo anterior con el nuevo conjunto de datos, generación de datos sintéticos para la clase minoritaria, incorporación de estos al conjunto original, reentrenamiento del modelo con el algoritmo que presentó el mejor desempeño en la etapa 1, y elaboración de una tabla comparativa de métricas (precisión, *recall*, F1-score) antes y después del reentrenamiento. Además, colaboró con Sofía en la interpretación de resultados y en la grabación del video de presentación de resultados.
+  * **Retos enfrentados:** Lograr mejoras significativas en las métricas del modelo tras la aumentación, así como asegurar la coherencia entre los nuevos datos sintéticos y el conjunto de datos original.
+  * **Uso de ChatGPT:** Asistencia en la generación de ejemplos sintéticos mediante técnicas de *prompting*, ajuste de hiperparámetros durante el reentrenamiento y comparación de métricas entre los modelos antes y después de la intervención.
+
+### Distribución de Puntos (100)
+
+* Mario Velásquez: **33,33 puntos**
+* Sofía Vásquez: **33,33 puntos**
+* Isabella Caputi: **33,33 puntos**
+
+### Reuniones Etapa 2
+
+1. **Reunión de lanzamiento y planeación (6 de octubre de 2025):** Definición de roles específicos (Isabella: aumentación y reentrenamiento; Sofía: automatización; Mario: desarrollo de aplicación; resultados: Sofía e Isabella) y revisión de los requerimientos técnicos del proyecto.
+2. **Reunión de ideación (7 de octubre de 2025):** Discusión sobre el enfoque metodológico del reentrenamiento, diseño de los *pipelines* y definición de la arquitectura general de la aplicación.
+3. **Reuniones de seguimiento:** Comunicación continua por medio de WhatsApp para monitorear avances, resolver inconvenientes técnicos y coordinar entregas parciales.
+4. **Reunión de finalización (12 de octubre de 2025):** Validación de resultados finales, revisión de métricas comparativas, verificación del funcionamiento completo de la aplicación y consolidación de los entregables en GitHub.
+
+### Puntos a Mejorar
+
+* Fortalecer la planificación del tiempo para permitir mayor margen de prueba e iteración.
+* Incrementar la frecuencia de reuniones sincrónicas para mejorar la comunicación técnica entre las etapas del proyecto.
+* Estandarizar la documentación técnica (API, modelo y aplicación) para asegurar la trazabilidad de los procesos y facilitar futuras actualizaciones.
+
+
 ## Etapa 2:
 ## Sección 1. (20%) Aumentación de datos y reentrenamiento del modelo 
 Se encuentra en el repositorio .....
