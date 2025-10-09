@@ -116,7 +116,7 @@ O en este link: https://www.canva.com/design/DAGyrtD3Y_Y/zrkBFva_3LasQTYU5w3y7w/
 * Estandarizar la documentación técnica (API, modelo y aplicación) para asegurar la trazabilidad de los procesos y facilitar futuras actualizaciones.
 
 
-## Etapa 2:
+# Etapa 2:
 ## Sección 1. (20%) Aumentación de datos y reentrenamiento del modelo 
 Se encuentra en el repositorio .....
 
