@@ -118,10 +118,11 @@ O en este link: https://www.canva.com/design/DAGyrtD3Y_Y/zrkBFva_3LasQTYU5w3y7w/
 
 # Etapa 2:
 ## Sección 1. (20%) Aumentación de datos y reentrenamiento del modelo 
-Se encuentra en el repositorio [.....](https://github.com/InteligenciaNegociosGrupo18/Proyecto1_Grupo18/)
+Se encuentra en el repositorio [https://github.com/InteligenciaNegociosGrupo18/Proyecto1_Grupo18/](https://github.com/InteligenciaNegociosGrupo18/Proyecto1_Grupo18/)
+
 
 ## Sección 2. (15%) Proceso de automatización del proceso de preparación de datos, construcción del modelo, persistencia del modelo y acceso por medio de API
-[.....](https://github.com/InteligenciaNegociosGrupo18/Proyecto1_Grupo18/)
+[https://github.com/InteligenciaNegociosGrupo18/Proyecto1_Grupo18/](https://github.com/InteligenciaNegociosGrupo18/Proyecto1_Grupo18/)
 Se prueba el Fast API de la siguiente forma:
 C:\Users\Sofia Toro\Documents\GitHub\Proyecto1_Grupo18\Etapa 2>uvicorn API:app --reload --port 8000
 
@@ -130,10 +131,12 @@ http://127.0.0.1:8000/docs#/default/retrain_retrain_post
 
 
 ## Sección 3. (25%) Desarrollo de la aplicación y justificación. 
-[.....](https://github.com/InteligenciaNegociosGrupo18/Proyecto1_Grupo18/)
+[https://github.com/InteligenciaNegociosGrupo18/Proyecto1_Grupo18/](https://github.com/InteligenciaNegociosGrupo18/Proyecto1_Grupo18/)
+
 
 ## Sección 4. (18%) Resultados. 
-[.....](https://github.com/InteligenciaNegociosGrupo18/Proyecto1_Grupo18/)
+[https://github.com/InteligenciaNegociosGrupo18/Proyecto1_Grupo18/](https://github.com/InteligenciaNegociosGrupo18/Proyecto1_Grupo18/)
+
 
 ## Sección 5. (10%) Trabajo en equipo
 
