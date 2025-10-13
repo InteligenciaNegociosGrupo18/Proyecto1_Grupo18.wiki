@@ -172,7 +172,7 @@ La aplicación se integra con el proceso de negocio en tres puntos: (i) ingesta 
 uvicorn API:app --host 0.0.0.0 --port 8000
 # Front
 streamlit run app_streamlit.py
-´´´
+```
 
 Docker (API)
 ```bash
@@ -181,7 +181,7 @@ docker build -t ods-api .
 docker run -p 8000:8000 -v ./data:/data \
   -e MODEL_DIR=/data -e MODEL_FILENAME=pipeline_model.joblib \
   -e NLTK_DATA=/app/nltk_data ods-api
-´´´
+```
 
 Nube: la API puede hospedarse en Render/Railway (HTTPS) y el front en Streamlit Cloud o contenedor propio. La API_BASE apunta al dominio público de la API.
 
