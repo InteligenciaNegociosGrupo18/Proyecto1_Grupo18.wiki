@@ -133,6 +133,76 @@ http://127.0.0.1:8000/docs#/default/retrain_retrain_post
 ## Sección 3. (25%) Desarrollo de la aplicación y justificación. 
 [https://github.com/InteligenciaNegociosGrupo18/Proyecto1_Grupo18/](https://github.com/InteligenciaNegociosGrupo18/Proyecto1_Grupo18/)
 
+**Video demostrativo (5 min):** https://www.youtube.com/watch?v=8AefGNa8y-k
+
+### Usuario/rol y conexión con el proceso
+El usuario final es el analista de programas del UNFPA (monitoreo y evaluación). La aplicación clasifica opiniones ciudadanas en tres ODS: ODS 1 – Fin de la pobreza, ODS 3 – Salud y bienestar y ODS 4 – Educación de calidad.  
+La aplicación se integra con el proceso de negocio en tres puntos: (i) ingesta y clasificación de textos (individual ó masiva), (ii) priorización programática con base en probabilidades por ODS, y (iii) mejora continua mediante reentrenamiento con nuevos ejemplos validados.
+
+### Diseño funcional (web)
+- Pestaña “Usuario”:
+  - Predicción individual** ó por CSV (`textos`).  
+  - Resultado con nombre del ODS y gráfica de probabilidades.  
+  - Descarga de resultados para tableros/reportes.
+- Pestaña “Experto (retrain)”:  
+  - Carga de `CSV` o `JSON` con `textos` y `labels` (1, 3, 4).  
+  - Reentrenamiento estratificado 70/30, retorno de precisión, recall y F1 macro y versión del modelo activo.  
+  - Persistencia del artefacto (`pipeline_model.joblib`) y metadatos (timestamp/ruta) para auditoría.
+
+### Arquitectura técnica
+- Backend: `FastAPI + Uvicorn` (Python). Pipeline `scikit-learn` (TF-IDF + clasificador), preprocesamiento con `nltk` y limpieza de HTML.  
+- **Endpoints:**
+
+| Ruta        | Método | Entrada                                                               | Salida                               |
+|-------------|--------|------------------------------------------------------------------------|--------------------------------------|
+| `/health`   | GET    | –                                                                      | estado + metadatos de versión        |
+| `/predict`  | POST   | `{ "instances":[{ "textos": "..." }, ...] }`                           | `predictions` + `probabilities`      |
+| `/retrain`  | POST   | `{ "instances":[{ "textos":"...", "labels":1 \| 3 \| 4 }, ...] }`      | `metrics` (precision, recall, f1)    |
+
+- Persistencia: volumen `/data` con `MODEL_DIR` y `MODEL_FILENAME`.  
+- Frontend: `Streamlit` consumiendo la API vía `API_BASE`.  
+- Contenedores: imagen Docker con recursos `nltk` precargados (`stopwords`, `punkt`, `punkt_tab`).  
+- Calidad y trazabilidad: logs de solicitudes/errores, normalización de etiquetas (evita mezclar “ODS 1” y `1`), metadatos de versión para rollback.
+
+### Despliegue y operación
+- Requisitos (modelo actual): 1–2 vCPU, 1–2 GB RAM, <1 GB de disco para modelo, `nltk` y logs.  
+- Local:
+```bash
+# API
+uvicorn API:app --host 0.0.0.0 --port 8000
+# Front
+streamlit run app_streamlit.py
+´´´
+
+Docker (API)
+```bash
+Copy code
+docker build -t ods-api .
+docker run -p 8000:8000 -v ./data:/data \
+  -e MODEL_DIR=/data -e MODEL_FILENAME=pipeline_model.joblib \
+  -e NLTK_DATA=/app/nltk_data ods-api
+´´´
+
+Nube: la API puede hospedarse en Render/Railway (HTTPS) y el front en Streamlit Cloud o contenedor propio. La API_BASE apunta al dominio público de la API.
+
+Justificación de valor
+
+La aplicación reduce tiempos de lectura manual, entrega probabilidades para priorización basada en evidencia y permite adaptar el modelo a nuevos contextos mediante reentrenamientos. Para el analista, esto se traduce en decisiones más oportunas y eficientes de clasificación de textos.
+
+Riesgos y mitigaciones
+
+Sesgo del modelo: mitigado al usar métricas macro por clase, definir umbrales mínimos, realizar reentrenamiento con datos curados y capacidad de rollback.
+
+Interpretación (sobreconfianza): mitigado con exposición explícita de probabilidades y señalización de baja confianza.
+
+Seguridad/privacidad: mitigado usando HTTPS, autenticación para /retrain, anonimización previa de textos sensibles.
+
+Disponibilidad: mitigado usando un volumen persistente /data, health checks y backups.
+
+Evidencia de usabilidad
+
+Se realizaron pruebas con 4 usuarios (estudiantes) en tareas de: clasificación individual, carga de CSV y reentrenamiento. Ajustes resultantes: etiquetas con nombre completo de ODS, gráfica con (recomendaron título/ejes/ticks a 45°) y mensajes de éxito/falla más claros. Resultado: tareas completadas en <2 min por usuario y comprensión inmediata de la salida (etiqueta + probabilidad).
+
 
 ## Sección 4. (18%) Resultados. 
 [https://github.com/InteligenciaNegociosGrupo18/Proyecto1_Grupo18/](https://github.com/InteligenciaNegociosGrupo18/Proyecto1_Grupo18/)
